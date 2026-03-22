@@ -1,0 +1,122 @@
+.screen-content {
+  margin: 120px auto;
+  margin-bottom: 30px;
+  padding: 25px;
+  width: 600px;
+  border-radius: 30px;
+  background-color: rgb(255, 255, 255);
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 20px;
+}
+.more-details {
+  margin: 25px;
+  cursor: pointer;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.5);
+}
+.details {
+  display: none;
+}
+.details.show {
+  display: block;
+}
+.btn {
+  min-width: 250px;
+  display: block;
+  margin: auto;
+}
+.screen-content h1 {
+  text-align: center;
+  font-size: 60px;
+  font-weight: 600;
+}
+.screen-content h2 {
+  text-align: center;
+  font-weight: 600;
+}
+.screen-content h3 {
+  font-size: 25px;
+  font-weight: 600;
+}
+.screen-content ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 25px 0px;
+}
+.screen-content li {
+  padding: 20px;
+  margin: 15px 0px;
+  color: rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  text-align: start;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  max-width: 100%;
+  transition: transform 0.2s ease;
+}
+.screen-content li:active {
+  transform: scale(0.98);
+}
+.screen-content li.active {
+  color: rgba(0, 0, 0, 0.7);
+  border-color: rgba(0, 0, 0, 0.7);
+}
+.screen-content li.correct {
+  color: #4aab02;
+  background-color: rgb(88, 204, 2, 0.2);
+  border-color: #4aab02;
+}
+.screen-content li.uncorrected {
+  color: #ff4b4b;
+  background-color: rgb(255, 75, 75, 0.2);
+  border-color: #ff4b4b;
+}
+.controller {
+  display: grid;
+  grid-template-columns: 1fr 0.4fr 1fr;
+}
+.screen-content .sticker {
+  display: block;
+  margin: auto;
+  margin-bottom: 25px;
+  width: 150px;
+}
+.quiz-info {
+  margin: 25px;
+  color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.quiz-preview {
+  margin-bottom: 25px;
+  width: 100%;
+  height: 150px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+.screen-content button {
+  padding: 20px;
+  background-color: #58cc02;
+  border: 2px solid #4aab02;
+  border-bottom: 5px solid #4aab02;
+  color: white;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 15px;
+  transition: transform 0.2s ease;
+}
+.screen-content button:active {
+  transform: scale(0.97);
+}
+.screen-content span {
+  text-align: center;
+  padding: 20px;
+  font-size: 25px;
+  font-weight: 600;
+}

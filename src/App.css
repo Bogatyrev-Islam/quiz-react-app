@@ -1,0 +1,24 @@
+body {
+  background-color: rgb(237, 240, 255);
+  font-size: 20px;
+}
+a {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.7);
+}
+input {
+  font-size: 20px;
+  color: rgba(0, 0, 0, 0.7);
+}
+button {
+  font-size: 20px;
+  color: rgba(0, 0, 0, 0.7);
+}
+textarea {
+  font-size: 20px;
+  color: rgba(0, 0, 0, 0.7);
+}
+select {
+  font-size: 20px;
+  color: rgba(0, 0, 0, 0.7);
+}
